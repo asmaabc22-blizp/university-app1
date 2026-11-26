@@ -3,11 +3,12 @@ import "./App.css";
 import Header from "./component/Header.jsx";
 import Navbar from "./component/Navbar.jsx";
 import StudentCard from "./component/Studentcard.jsx";
+import StudentForm from "./component/StudentForm.jsx";
 import Footer from "./component/Footer.jsx";
 import StudentImage from "./assets/etudiant.jpg";
 import StudentImage2 from "./assets/im2.jpg";
 import StudentImage3 from "./assets/img3.jpg";
-import StudentImage4 from "./assets/img4.jpg";
+//import StudentImage4 from "./assets/img4.jpg";
 
 
 
@@ -52,22 +53,18 @@ function App() {
   ]);
   const [filtre, setFiltre] = useState("");
 
-  function ajouterEtudiant() {
-    const id = Date.now();
-    const nouvelEtudiant = {
-      id: 4,
-      prenom: "Yassine",
-      nom: "Ben Salem",
-      groupe: "GLSI 2",
-      ville: "Sfax",
-      email: `yassine.bensalem.${id}@gmail.com`,
-      telephone: "+216 44 444 444",
-      filiere: "Génie Logiciel",
-      anneeEtude: "2026/2027",
-      image: StudentImage4,
+  function ajouterEtudiant(nouvelEtudiant) {
 
+    const etudiantAvecId = {
+      ...nouvelEtudiant,
+      id: Date.now()
     };
-    setEtudiants([...etudiants, nouvelEtudiant]);
+
+    setEtudiants((anciensEtudiants) => [
+      ...anciensEtudiants,
+      etudiantAvecId
+    ]);
+
   }
 
   function supprimerEtudiant(id) {
@@ -79,9 +76,8 @@ function App() {
       etudiants.map((e) => (e.id === id ? { ...e, prenom: nouveauPrenom } : e))
     );
   }
-  function ajouteretudiant() {
-    props.onSupprimer(props.id);
-  }
+
+
 
 
   const etudiantsFiltres = etudiants.filter((e) =>
@@ -92,10 +88,7 @@ function App() {
     <div>
       <Header />
       <Navbar />
-
-      <div className="actions">
-        <button onClick={ajouterEtudiant}>+ Ajouter un étudiant</button>
-      </div>
+      <StudentForm onAjouter={ajouterEtudiant} />
 
       <div className="filtre">
         <input

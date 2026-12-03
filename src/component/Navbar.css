@@ -1,20 +1,32 @@
-.Navbar {
-  background-color: #87037a;
+nav {
   display: flex;
   justify-content: center;
-  gap: 28px;
-  padding: 14px 16px;
+  align-items: center;
+  gap: 15px;
+  margin: 15px auto 25px;
 }
 
-.Navbar a {
-  color: rgb(233, 127, 205);
+nav a {
+  display: inline-block;
+  background-color: #87037a;
+  color: white;
+  padding: 10px 22px;
+  border-radius: 8px;
   text-decoration: none;
-  font-size: 1rem;
-  padding: 4px 8px;
-  border-bottom: 2px solid transparent;
-  transition: border-color 0.2s;
+  font-size: 15px;
+  font-weight: 600;
+  transition: all 0.3s ease;
+  box-shadow: 0 3px 6px rgba(135, 3, 122, 0.15);
 }
 
-.Navbar a:hover {
-  border-bottom-color: rgb(233, 127, 205);
+nav a:hover {
+  background-color: rgb(233, 127, 205);
+  color: #87037a;
+  transform: translateY(-3px);
+  box-shadow: 0 5px 10px rgba(135, 3, 122, 0.2);
+}
+
+nav a.active {
+  background-color: rgb(233, 127, 205);
+  color: #87037a;
 }

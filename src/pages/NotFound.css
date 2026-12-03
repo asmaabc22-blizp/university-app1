@@ -1,0 +1,34 @@
+section:not(.contact):not(.Home):not(.detail-etudiant):has(> h1 + p) {
+    background-color: rgb(243, 201, 232);
+    max-width: 600px;
+    margin: 50px auto;
+    padding: 45px;
+    border-radius: 12px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+    text-align: center;
+}
+
+section:not(.contact):not(.Home):not(.detail-etudiant):has(> h1 + p) h1 {
+    color: #87037a;
+    font-size: 6rem;
+    margin: 10px 0;
+}
+
+section:not(.contact):not(.Home):not(.detail-etudiant):has(> h1 + p) p {
+    color: #555;
+    font-size: 1.2rem;
+    margin: 20px 0;
+}
+
+section:not(.contact):not(.Home):not(.detail-etudiant):has(> h1 + p) a {
+    display: inline-block;
+    background-color: #87037a;
+    color: rgb(233, 127, 205);
+    padding: 10px 20px;
+    border-radius: 6px;
+    text-decoration: none;
+}
+
+section:not(.contact):not(.Home):not(.detail-etudiant):has(> h1 + p) a:hover {
+    background-color: #901860;
+}

@@ -1,0 +1,84 @@
+.home {
+    max-width: 900px;
+    margin: 40px auto;
+    padding: 45px 35px;
+    background-color: rgb(243, 201, 232);
+    border-radius: 15px;
+    box-shadow: 0 4px 12px rgba(135, 3, 122, 0.12);
+    text-align: center;
+}
+
+/* Titre principal */
+.home h1 {
+    margin-bottom: 15px;
+    font-size: 2.5rem;
+    color: #87037a;
+    font-weight: bold;
+}
+
+/* Sous-titre */
+.home h2 {
+    margin-bottom: 25px;
+    font-size: 1.5rem;
+    color: #a83285;
+}
+
+/* Paragraphes */
+.home p {
+    margin: 15px auto;
+    max-width: 750px;
+    line-height: 1.8;
+    font-size: 1.05rem;
+    color: #66515f;
+}
+
+/* Cartes des fonctionnalités */
+.home .features {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    margin-top: 35px;
+    flex-wrap: wrap;
+}
+
+.home .feature-card {
+    flex: 1;
+    min-width: 180px;
+    padding: 22px 15px;
+    background-color: white;
+    border: 1px solid rgb(191, 138, 177);
+    border-radius: 12px;
+    box-shadow: 0 2px 7px rgba(135, 3, 122, 0.08);
+    transition: 0.3s;
+}
+
+.home .feature-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 5px 14px rgba(135, 3, 122, 0.16);
+}
+
+.home .feature-card h3 {
+    color: #87037a;
+    margin-bottom: 10px;
+}
+
+.home .feature-card p {
+    font-size: 0.95rem;
+    margin: 0;
+}
+
+/* Responsive */
+@media (max-width: 600px) {
+    .home {
+        margin: 20px 12px;
+        padding: 30px 18px;
+    }
+
+    .home h1 {
+        font-size: 1.9rem;
+    }
+
+    .home .features {
+        flex-direction: column;
+    }
+}

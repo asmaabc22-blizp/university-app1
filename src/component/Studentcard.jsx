@@ -1,3 +1,4 @@
+import { Link } from "react-router-dom";
 import './Studentcard.css';
 import { useState } from "react";
 
@@ -53,6 +54,7 @@ function Studentcard(props) {
                 <button>Contacter</button>
                 <button onClick={modifier}>Modifier</button>
                 <button onClick={supprimer}>Supprimer</button>
+                <Link to={`/etudiants/${props.id}`}>Voir les détails</Link>
             </div>
         </div>
     );

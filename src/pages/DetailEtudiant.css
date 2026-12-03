@@ -1,0 +1,52 @@
+.detail-etudiant {
+    background-color: rgb(236, 201, 220);
+    width: 550px;
+    max-width: 90%;
+    margin: 30px auto;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+    text-align: center;
+}
+
+.detail-etudiant h2 {
+    color: #901860;
+    font-size: 1.8rem;
+    margin: 15px 0;
+}
+
+.detail-etudiant img {
+    width: 130px;
+    height: 130px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 4px solid #87037a;
+    margin: 15px auto;
+}
+
+.detail-etudiant p {
+    color: #555;
+    font-size: 1rem;
+    margin: 12px 0;
+    padding: 8px;
+    border-bottom: 1px solid #e6b4d0;
+    text-align: left;
+}
+
+.detail-etudiant strong {
+    color: #901860;
+}
+
+.retour-link {
+    display: inline-block;
+    background-color: #87037a;
+    color: rgb(236, 201, 220);
+    padding: 9px 16px;
+    border-radius: 6px;
+    text-decoration: none;
+    margin-bottom: 15px;
+}
+
+.retour-link:hover {
+    background-color: #901860;
+}
